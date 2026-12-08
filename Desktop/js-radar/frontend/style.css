@@ -1,0 +1,119 @@
+body { 
+    background: #0d1117; 
+    color: #c9d1d9; 
+    font-family: 'Courier New', Courier, monospace; 
+    text-align: center; 
+    margin: 0;
+    padding: 20px;
+}
+
+.container { 
+    max-width: 700px; 
+    margin: 40px auto; 
+    padding: 30px; 
+    border: 2px solid #58a6ff; /* Glowing Blue Border */
+    border-radius: 12px; 
+    background: #161b22; 
+    box-shadow: 0 0 20px rgba(88, 166, 255, 0.2); /* Glow effect */
+}
+
+h1 {
+    color: #58a6ff;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #8b949e;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input { 
+    padding: 12px; 
+    width: 65%; 
+    background: #0d1117; 
+    color: white; 
+    border: 1px solid #30363d; 
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #58a6ff;
+}
+
+button { 
+    padding: 12px 20px; 
+    background: #2ea043; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 6px;
+    font-weight: bold;
+    font-family: inherit;
+}
+
+button:hover { 
+    background: #3fb950; 
+}
+
+button:disabled {
+    background: #238636;
+    cursor: not-allowed;
+}
+
+ul { 
+    list-style-type: none; 
+    padding: 0; 
+    text-align: left; 
+    margin-top: 20px;
+}
+
+li { 
+    background: #21262d; 
+    margin: 8px 0; 
+    padding: 12px; 
+    border-left: 4px solid #f85149; 
+    word-break: break-all; 
+    position: relative; /* Copy button ke liye zaroori hai */
+    border-radius: 4px;
+}
+
+.endpoint-item { 
+    border-left: 4px solid #58a6ff; 
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 18px;
+    color: #f0f6fc;
+}
+
+#loader {
+    margin-top: 20px;
+    color: #d29922;
+    font-weight: bold;
+}
+
+#stats {
+    margin-top: 15px; 
+    color: #58a6ff; 
+    font-weight: bold; 
+    font-size: 14px;
+}
+
+/* Copy Button ka style */
+li span {
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+
+li span:hover {
+    transform: scale(1.2);
+}

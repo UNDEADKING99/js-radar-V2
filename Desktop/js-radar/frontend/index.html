@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Radar V2 - Advanced Recon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 JS Radar V2</h1>
+        <p class="subtitle">Advanced JS Analysis for Secrets & Endpoints.</p>
+        
+        <div class="input-group">
+            <input type="text" id="urlInput" placeholder="https://example.com">
+            <button onclick="startScan()" id="scanBtn">Scan Now</button>
+        </div>
+
+        <!-- Naya Stats Section (Files Scanned Counter) -->
+        <div id="stats" style="margin-top: 15px; color: #58a6ff; font-weight: bold; font-size: 14px;"></div>
+
+        <div id="loader" style="display:none;">Scanning... Please wait 🕵️‍♂️</div>
+
+        <div id="results" style="display:none;">
+            <h2>⚠️ Secrets Found (<span id="secretCount">0</span>)</h2>
+            <ul id="secretList"></ul>
+
+            <h2>🔗 Hidden Endpoints (<span id="endpointCount">0</span>)</h2>
+            <ul id="endpointList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
